@@ -1,1 +1,1 @@
-savedcmd_camera_drv.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /usr/src/linux-headers-6.17.0-23-generic/scripts/module.lds -o camera_drv.ko camera_drv.o camera_drv.mod.o .module-common.o
+savedcmd_camera_drv.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /usr/src/linux-headers-6.17.0-29-generic/scripts/module.lds -o camera_drv.ko camera_drv.o camera_drv.mod.o .module-common.o

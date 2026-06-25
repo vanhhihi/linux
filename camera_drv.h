@@ -18,17 +18,20 @@
 #include <linux/list.h>
 #include <linux/usb.h>
 
+#define CAM_DEFAULT_FPS      30
+
 /* ─────────────────────────────────────────────
  * CONSTANTS
  * ───────────────────────────────────────────── */
 #define DRIVER_NAME          "camera_drv"
 #define DRIVER_VERSION       "2.0.0"
 
-#define CAM_DEFAULT_WIDTH    640
-#define CAM_DEFAULT_HEIGHT   480
+#define CAM_DEFAULT_WIDTH    2560
+#define CAM_DEFAULT_HEIGHT   1440
 #define CAM_DEFAULT_FPS      30
+#define CAM_DEFAULT_SIZEIMAGE   (CAM_DEFAULT_WIDTH * CAM_DEFAULT_HEIGHT * 2)
 
-#define CAM_MIN_BUFFERS      2
+#define CAM_MIN_BUFFERS      4
 #define CAM_MAX_BUFFERS      8
 
 /* ─────────────────────────────────────────────
